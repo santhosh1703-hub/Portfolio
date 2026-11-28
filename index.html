@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<title>Santhosh R | Data & Business Analyst</title>
+<style>
+:root{color-scheme:dark;--bg:#0a192f;--card:#112240;--tx:#e6edf7;--mu:#8fa3c2;--ac:#4f8cff;--ac2:#22d3ee;--bd:#1f3558;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme="dark"]{--bg:#0a192f;--card:#112240;--tx:#e6edf7;--mu:#8fa3c2;--bd:#1f3558}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.6}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--bg)}
+a{color:inherit;text-decoration:none}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--bd)}
+.logo{font-weight:800;font-size:1.3rem}.logo b{color:var(--ac)}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:.92rem;color:var(--mu)}nav ul a:hover{color:var(--ac)}
+@media(max-width:640px){nav ul{display:none}}
+section{padding:80px 5vw;max-width:1100px;margin:auto}
+.tag{color:var(--ac2);font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600}
+h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.15;margin:.3em 0}h2{font-size:clamp(1.6rem,4vw,2.3rem);margin:.2em 0 .6em}
+.grad{background:linear-gradient(90deg,var(--ac),var(--ac2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero{min-height:88vh;display:flex;flex-direction:column;justify-content:center}
+.badge{display:inline-block;border:1px solid var(--bd);background:var(--card);padding:6px 14px;border-radius:99px;font-size:.82rem;color:var(--mu);width:fit-content}
+.hero p{color:var(--mu);max-width:640px;font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chip{border:1px solid var(--bd);background:var(--card);padding:5px 13px;border-radius:99px;font-size:.85rem}
+.btn{display:inline-block;padding:12px 24px;border-radius:10px;font-weight:600;border:1px solid var(--ac);cursor:pointer;font:inherit;font-weight:600}
+.btn.p{background:linear-gradient(90deg,var(--ac),var(--ac2));color:#fff;border:0}.btn.s{background:transparent;color:var(--tx)}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}
+.stat{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px;text-align:center}.stat b{display:block;font-size:2rem;color:var(--ac)}.stat span{font-size:.75rem;color:var(--mu);letter-spacing:.08em}
+.tl{border-left:2px solid var(--bd);margin-left:8px;padding-left:24px}
+.item{position:relative;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:18px 20px;margin-bottom:18px}
+.item::before{content:"";position:absolute;left:-33px;top:24px;width:14px;height:14px;border-radius:50%;background:var(--ac);border:3px solid var(--bg)}
+.item h3{margin:0}.item small{color:var(--ac2)}.item ul{margin:8px 0 0;padding-left:18px;color:var(--mu);font-size:.93rem}
+.tabs{display:flex;gap:8px;margin-bottom:22px;flex-wrap:wrap}
+.tab{padding:9px 20px;border-radius:99px;border:1px solid var(--bd);background:var(--card);color:var(--tx);cursor:pointer;font:inherit;font-size:.92rem}
+.tab.on{background:var(--ac);border-color:var(--ac);color:#fff}
+.pane{display:none}.pane.on{display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;height:190px;object-fit:cover;object-position:top;cursor:zoom-in;border-bottom:1px solid var(--bd)}
+.card .nb{height:120px;display:grid;place-items:center;font-size:2.6rem;background:linear-gradient(135deg,color-mix(in srgb,var(--ac) 25%,var(--card)),var(--card))}
+.card div.b{padding:16px}.card h3{margin:0 0 6px;font-size:1.05rem}.card p{margin:0 0 10px;color:var(--mu);font-size:.9rem}
+.card .chips{margin:0}.card .chip{font-size:.75rem;padding:3px 10px}
+.grp{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:18px;margin-bottom:14px}.grp h4{margin:0 0 10px;color:var(--ac2)}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:26px}@media(max-width:760px){.contact{grid-template-columns:1fr}}
+.ci{display:flex;gap:14px;background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px;margin-bottom:12px}.ci small{display:block;color:var(--mu)}
+form{display:grid;gap:12px}input,textarea{width:100%;padding:12px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:inherit}
+footer{text-align:center;color:var(--mu);padding:30px;border-top:1px solid var(--bd);font-size:.88rem}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:100;padding:20px}#lb.on{display:flex}#lb img{max-width:100%;max-height:100%;border-radius:8px}
+.pic{display:block;width:170px;height:170px;border-radius:50%;object-fit:cover;object-position:top;border:4px solid var(--ac);box-shadow:0 0 0 6px color-mix(in srgb,var(--ac) 20%,transparent);margin:0 0 22px}
+@keyframes chipIn{from{opacity:0;transform:translateY(18px) scale(.85)}to{opacity:1;transform:none}}
+.hero .chips .chip{opacity:0;animation:chipIn .6s cubic-bezier(.2,.8,.2,1) 1 forwards}
+.hero .chips .chip:nth-child(1){animation-delay:.3s}
+.hero .chips .chip:nth-child(2){animation-delay:.6s}
+.hero .chips .chip:nth-child(3){animation-delay:.9s}
+.hero .chips .chip:nth-child(4){animation-delay:1.2s}
+.hero .chips .chip:nth-child(5){animation-delay:1.5s}
+@media (prefers-reduced-motion:reduce){.hero .chips .chip{opacity:1;animation:none}}
+.marquee{overflow:hidden;margin:14px 0;max-width:640px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mtrack{display:flex;width:max-content;animation:mq 14s linear infinite}
+.marquee:hover .mtrack{animation-play-state:paused}
+.mgrp{display:flex;gap:10px;padding-right:10px}
+.mgrp .chip{white-space:nowrap;font-weight:600;transition:transform .2s,border-color .2s}
+.mgrp .chip:hover{transform:translateY(-3px);border-color:var(--ac2)}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.mtrack{animation:none}.marquee{overflow-x:auto}}
+.hero .chips .chip{display:inline-block;opacity:0;animation:chipIn .6s ease forwards,chipWave 3s ease-in-out infinite;border-color:color-mix(in srgb,var(--ac) 45%,var(--bd))}
+.hero .chips .chip:nth-child(1){animation-delay:.2s,1.2s}
+.hero .chips .chip:nth-child(2){animation-delay:.5s,1.7s}
+.hero .chips .chip:nth-child(3){animation-delay:.8s,2.2s}
+.hero .chips .chip:nth-child(4){animation-delay:1.1s,2.7s}
+.hero .chips .chip:nth-child(5){animation-delay:1.4s,3.2s}
+@keyframes chipIn{from{opacity:0;transform:translateY(18px) scale(.9)}to{opacity:1;transform:none}}
+@keyframes chipWave{0%,100%{transform:translateY(0);box-shadow:none}15%{transform:translateY(-8px);color:var(--ac2);box-shadow:0 8px 18px color-mix(in srgb,var(--ac) 30%,transparent)}30%{transform:translateY(0);box-shadow:none}}
+@media (prefers-reduced-motion:reduce){.hero .chips .chip{animation:none;opacity:1}}
+
+/* Hero skill chips: slide in one by one, then wave in sequence */
+@keyframes chipIn{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:translateX(0)}}
+@keyframes chipWave{0%,22%,100%{transform:translateY(0);border-color:var(--bd);box-shadow:none;color:var(--tx)}9%{transform:translateY(-9px);border-color:var(--ac2);box-shadow:0 8px 18px color-mix(in srgb,var(--ac2) 35%,transparent);color:var(--ac2)}}
+.hero .chips .chip{animation:chipIn .6s ease both,chipWave 3.6s ease-in-out infinite}
+.hero .chips .chip:nth-child(1){animation-delay:.1s,.9s}
+.hero .chips .chip:nth-child(2){animation-delay:.3s,1.3s}
+.hero .chips .chip:nth-child(3){animation-delay:.5s,1.7s}
+.hero .chips .chip:nth-child(4){animation-delay:.7s,2.1s}
+.hero .chips .chip:nth-child(5){animation-delay:.9s,2.5s}
+@media (prefers-reduced-motion:reduce){.hero .chips .chip{animation:none}}
+
+/* ===== Purple-to-navy glass theme ===== */
+:root,:root[data-theme="dark"]{color-scheme:dark;--bg:#1a1050;--card:rgba(255,255,255,.055);--tx:#f1f0ff;--mu:#a9b0d6;--ac:#8b5cf6;--ac2:#22d3ee;--bd:rgba(255,255,255,.12)}
+body{background:#0a1f48 linear-gradient(180deg,#2b0e62 0%,#1c1257 28%,#112a60 68%,#0a1f48 100%);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(70% 38% at 50% 0%,rgba(139,92,246,.35),transparent 70%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 1200'%3E%3Cg fill='none' stroke='%2388a8ff' stroke-opacity='.14' stroke-width='1.3'%3E%3Cpath d='M0 640C140 580 260 720 400 660S660 580 800 660'/%3E%3Cpath d='M0 700C140 640 260 780 400 720S660 640 800 720'/%3E%3Cpath d='M0 780C140 720 260 860 400 800S660 720 800 800'/%3E%3Cpath d='M0 880C140 820 260 960 400 900S660 820 800 900'/%3E%3Cpath d='M0 980C140 920 260 1060 400 1000S660 920 800 1000'/%3E%3C/g%3E%3C/svg%3E") center/100% 100% no-repeat}
+h1,h2,h3,.logo{font-family:Poppins,Inter,system-ui,sans-serif}
+h1,h2{font-weight:700}
+nav{background:rgba(20,10,56,.72);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.logo{font-weight:700}.logo b{color:var(--ac2)}
+nav ul a{transition:color .2s}
+.grad{background:linear-gradient(90deg,#8b5cf6,#3b82f6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.badge,.tag{display:inline-block;padding:6px 16px;border-radius:99px;border:1px solid rgba(139,92,246,.35);background:rgba(139,92,246,.14);color:#a78bfa;font-size:.82rem;letter-spacing:0;text-transform:none;font-weight:500;margin-bottom:8px}
+.btn{border:1px solid rgba(255,255,255,.16)}
+.btn.p{background:linear-gradient(90deg,#7c5cff,#2dd4ff);color:#fff;border:0;box-shadow:0 8px 24px rgba(99,102,241,.35)}
+.btn.s{background:rgba(10,8,40,.45);color:#fff}
+.chip{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14);color:#d7dbf5}
+.card,.item,.stat,.grp,.ci{-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 10px 32px rgba(5,5,40,.28)}
+.stat b{color:#fff}
+.tl{border-left:2px solid transparent;border-image:linear-gradient(180deg,#8b5cf6,#22d3ee) 1}
+.item::before{background:linear-gradient(135deg,#8b5cf6,#22d3ee);border-color:#1c1257;box-shadow:0 0 0 4px rgba(139,92,246,.25)}
+.item small{color:#a78bfa}
+.item ul li::marker{color:var(--ac2)}
+.tab{background:rgba(255,255,255,.06)}
+.tab.on{background:linear-gradient(90deg,#7c5cff,#3b82f6);border-color:transparent;box-shadow:0 6px 18px rgba(99,102,241,.35)}
+.card .nb{background:linear-gradient(135deg,rgba(139,92,246,.35),rgba(34,211,238,.12))}
+input,textarea{background:rgba(255,255,255,.06);color:#fff}
+input::placeholder,textarea::placeholder{color:#8f97c0}
+input:focus,textarea:focus{outline:none;border-color:#8b5cf6;box-shadow:0 0 0 3px rgba(139,92,246,.25)}
+.ci>span:first-child{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:12px;background:rgba(139,92,246,.18)}
+footer{background:rgba(10,8,40,.35)}
+.pic{width:min(100%,280px);height:340px;border-radius:28px;border:1px solid rgba(255,255,255,.22);box-shadow:0 20px 60px rgba(139,92,246,.35);margin:0 auto 30px}
+#experience,#portfolio,#contact{text-align:center}
+.item,.card,.grp,.ci,.contact form,.tl{text-align:left}
+.tabs{justify-content:center}.grp .chips{justify-content:flex-start}
+.sub{color:var(--mu);max-width:560px;margin:-.2em auto 30px}
+/* hero illustration + social */
+.viz{display:block;width:min(100%,320px);height:auto;margin:0 auto 30px;filter:drop-shadow(0 0 36px rgba(139,92,246,.4))}
+.social{display:flex;gap:12px;margin-top:22px}
+.social a{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);color:#e4e6ff;transition:transform .2s,background .2s}
+.social a:hover{transform:translateY(-3px);background:linear-gradient(135deg,#7c5cff,#2dd4ff);color:#fff}
+.social svg{width:20px;height:20px}
+@media(min-width:900px){.hero{display:grid;grid-template-columns:1.1fr .9fr;column-gap:40px;align-content:center;justify-content:stretch}.hero>.viz{grid-column:2;grid-row:1/7;align-self:center;width:min(100%,380px);margin:0 auto}.hero>:not(.viz){grid-column:1}}
+/* mobile hamburger */
+.burger{display:none;flex-direction:column;justify-content:center;gap:5px;width:40px;height:40px;padding:8px;background:none;border:0;cursor:pointer}
+.burger span{display:block;height:2px;border-radius:2px;background:#fff;transition:transform .25s,opacity .25s}
+nav.open .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+nav.open .burger span:nth-child(2){opacity:0}
+nav.open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:640px){.burger{display:flex}nav.open ul{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;gap:16px;padding:18px 5vw 22px;background:rgba(20,10,56,.96);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--bd);font-size:1rem}}
+</style></head><body>
+<nav><a class="logo" href="#home">Santhosh<b>.</b></a><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#contact">Contact</a></li></ul><button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button></nav>
+
+<section class="hero" id="home">
+<svg class="viz" viewBox="0 0 300 220" role="img" aria-label="Analytics dashboard illustration"><defs><linearGradient id="vg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f8cff"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient><linearGradient id="vg2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><rect x="2" y="2" width="296" height="216" rx="18" fill="#0d0a2b" stroke="url(#vg2)" stroke-width="1.5"/><path d="M2 20a18 18 0 0 1 18-18h260a18 18 0 0 1 18 18v16H2z" fill="#fff" opacity=".04"/><circle cx="22" cy="19" r="4" fill="#ff5f57"/><circle cx="36" cy="19" r="4" fill="#febc2e"/><circle cx="50" cy="19" r="4" fill="#28c840"/><rect x="24" y="72" width="40" height="58" rx="6" fill="url(#vg1)"/><rect x="76" y="92" width="36" height="38" rx="6" fill="#1f8a9b"/><rect x="124" y="52" width="40" height="78" rx="6" fill="url(#vg1)"/><circle cx="232" cy="90" r="30" fill="none" stroke="#fff" stroke-opacity=".08" stroke-width="8"/><circle cx="232" cy="90" r="30" fill="none" stroke="url(#vg2)" stroke-width="8" stroke-linecap="round" stroke-dasharray="130 58.5" transform="rotate(-90 232 90)"/><polyline points="22,168 62,186 100,158 136,182 176,152 212,174 250,148 280,160" fill="none" stroke="#22d3ee" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="62" cy="186" r="4" fill="#fff"/><circle cx="136" cy="182" r="4" fill="#fff"/><rect x="24" y="200" width="252" height="8" rx="4" fill="#fff" opacity=".08"/><rect x="24" y="200" width="132" height="8" rx="4" fill="url(#vg2)"/></svg>
+<span class="badge">◇ Available for opportunities</span>
+<h1>Data Analyst<br><span class="grad">& Business Analytics</span></h1>
+<p>MBA student in Business Analytics, passionate about turning raw data into clear, data-driven insights that support smart business decisions.</p>
+<div class="marquee" aria-label="Skills: Python, SQL, Power BI, Tableau, Excel"><div class="mtrack"><div class="mgrp"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">Power BI</span><span class="chip">Tableau</span><span class="chip">Excel</span></div><div class="mgrp" aria-hidden="true"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">Power BI</span><span class="chip">Tableau</span><span class="chip">Excel</span></div></div></div>
+<div class="row"><a class="btn p" href="#portfolio">View Projects</a><a class="btn s" href="#contact">Contact Me</a></div>
+<div class="social"><a href="https://www.linkedin.com/in/santhosh-r-analytics" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1-.02 5 2.5 2.5 0 0 1 .02-5zM3 9.75h4V21H3zM9.75 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.59V21h-4z"/></svg></a><a href="mailto:ramsanthosh1970@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a><a href="tel:+919941172761" aria-label="Phone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></a></div>
+</section>
+
+<section id="about"><img class="pic" src="data:image/jpeg;base64,...PASTE_ORIGINAL_BASE64_HERE..." alt="Santhosh R"><span class="tag">◇ About Me</span><h2>Hello, I'm <span class="grad">Santhosh R</span></h2>
+<p style="color:var(--mu);max-width:720px">MBA student specializing in Business Analytics, skilled in Excel, SQL, Power BI and Tableau, with hands-on HR operations experience at Brakes India Private Limited. A strong analytical mindset, quick learner and team player, seeking an entry-level data analytics role where I can turn data into decisions.</p>
+<div class="row"><a class="btn p" id="Resume" href="./SANTHOSH_R_resume.pdf" download="Santhosh_R_Resume.pdf" role="button">⬇ Download Resume</a><a class="btn s" href="#portfolio">View Projects</a></div>
+<div class="stats"><div class="stat"><b>7</b><span>PROJECTS</span></div><div class="stat"><b>9</b><span>CERTIFICATIONS</span></div><div class="stat"><b>2</b><span>INTERNSHIPS</span></div></div></section>
+
+<section id="experience"><span class="tag">◇ My Journey</span><h2>Experience & <span class="grad">Education</span></h2>
+<p class="sub">A timeline of my internships and academic background.</p>
+<div class="tl">
+<div class="item"><h3>Intern – Personnel & HR Department</h3><small>Brakes India Pvt. Ltd., Chennai · 3 Oct – 31 Oct 2025</small><ul><li>Assisted in recruitment activities and interview coordination.</li><li>Managed HR documentation, file arrangements and candidate voucher processing.</li><li>Supported Learning & Development activities and gained exposure to performance appraisal systems.</li></ul></div>
+<div class="item"><h3>Project Intern – Personnel & HR Department</h3><small>Brakes India Pvt. Ltd., Chennai · 16 Feb – 10 Apr 2026</small><ul><li>Studied employee performance analytics and productivity improvement, analysing metrics to identify productivity gaps.</li><li>Prepared reports and insights to support decision-making, employee engagement and organisational performance.</li></ul></div>
+<div class="item"><h3>MBA – Business Analytics</h3><small>Dr. M.G.R. Educational & Research Institute, Chennai · 2024 – 2026</small><ul><li>Percentage: 83%</li></ul></div>
+<div class="item"><h3>B.Com (General)</h3><small>D.R.C.C.C Hindu College, Madras University · 2021 – 2024</small><ul><li>Percentage: 80%</li></ul></div>
+<div class="item"><h3>HSC & SSLC – State Board</h3><small>Sriram Vidhya Mandir Hr. Sec. School</small><ul><li>HSC: 82% · SSLC: 77%</li></ul></div>
+</div></section>
+
+<section id="portfolio"><span class="tag">◇ My Work</span><h2>Portfolio <span class="grad">Showcase</span></h2>
+<p class="sub">Explore my journey through projects, certifications, and technical expertise.</p>
+<div class="tabs"><button class="tab on" data-t="p1">Projects</button><button class="tab" data-t="p2">Certificates</button><button class="tab" data-t="p3">Tech Stack</button></div>
+
+<div class="pane on" id="p1"><div class="grid">
+<div class="card"><img src="data:image/jpeg;base64,...PASTE_ORIGINAL_BASE64_HERE..." alt="Netflix dashboard"><div class="b"><h3>Netflix Content Dashboard</h3><p>Power BI dashboard covering 8.8K titles: ratings, genres, country map, movie vs TV split and release-year trends.</p><div class="chips"><span class="chip">Power BI</span><span class="chip">Data Viz</span></div></div></div>
+<div class="card"><img src="data:image/jpeg;base64,...PASTE_ORIGINAL_BASE64_HERE..." alt="Sales order dashboard"><div class="b"><h3>Sales Order Dashboard</h3><p>KPIs for 30M sales, 8.53M profit and 2K quantity, with category, product, region, segment, channel and monthly trend views.</p><div class="chips"><span class="chip">Power BI</span><span class="chip">KPIs</span></div></div></div>
+<div class="card"><img src="data:image/jpeg;base64,...PASTE_ORIGINAL_BASE64_HERE..." alt="Blinkit Sales Analysis Dashboard"><div class="b"><h3>Blinkit Sales Analysis Dashboard</h3><p>Power BI dashboard on Blinkit sales data: $1.20M total sales, 8,523 items, 3.9 avg rating. Analysed sales by item type, fat content, outlet size, location and establishment year.</p><div class="chips"><span class="chip">Power BI</span><span class="chip">Data Visualization</span><span class="chip">Business Intelligence</span></div></div></div>
+<div class="card"><img src="data:image/png;base64,...PASTE_ORIGINAL_BASE64_HERE..." alt="PhonePe Dashboard"><div class="b"><h3>PhonePe Payments Analytics Dashboard</h3><p>Interactive Power BI dashboard tracking UPI and digital payments over 12 months: TPV, transactions, active users, payment success rate, funnel, failure reasons and top merchant categories.</p><div class="chips"><span class="chip">Power BI</span><span class="chip">DAX</span><span class="chip">Payments</span></div></div></div>
+ <div class="card"><img src="data:image/jpeg;base64,...PASTE_ORIGINAL_BASE64_HERE..." alt="HR Analytics Dashboard"><div class="b"><h3>HR Analytics Dashboard</h3><p>Tableau dashboard on 1,470 employees showing attrition rate (16.12%), department, education and age-group attrition, gender split and job satisfaction.</p><div class="chips"><span class="chip">Tableau</span><span class="chip">HR Analytics</span></div></div></div>
+<div class="card"><div class="nb">👥</div><div class="b"><h3>Employee Performance Analytics</h3><p>Brakes India study of productivity, attendance and efficiency metrics; identified key performance factors and gave data-driven recommendations.</p><div class="chips"><span class="chip">Excel</span><span class="chip">SPSS</span></div></div></div>
+<div class="card"><div class="nb">🎓</div><div class="b"><h3>Learning & Development Study</h3><p>Detailed study of L&D practices at Brakes India on how structured training improves employee skills and performance.</p><div class="chips"><span class="chip">HR Analytics</span><span class="chip">Research</span></div></div></div>
+</div></div>
+
+<div class="pane" id="p2"><div class="grid">
+<div class="card"><img src="data:image/jpeg;base64,...PASTE_ORIGINAL_BASE64_HERE..." alt="Internship certificate"><div class="b"><h3>Internship Training Certificate</h3><p>Brakes India Pvt. Ltd., Chennai — Oct 2025</p></div></div>
+<div class="card"><img src="data:image/jpeg;base64,...PASTE_ORIGINAL_BASE64_HERE..." alt="Project work certificate"><div class="b"><h3>Project Work Certificate</h3><p>Employee Performance Analytics & Productivity Improvement — Feb to Apr 2026</p></div></div>
+<div class="card"><div class="nb">🏅</div><div class="b"><h3>More Certifications</h3><p>Diploma in Data Analyst (RK Infotech Academy) · Business Intelligence Analytics · Introduction to Python (IBM) · Artificial Intelligence Analyst (IBM) · AI-Business Analyst · Power BI Micro Course · Typewriting English – Senior Grade · Microsoft Office · Tally ERP 9</p></div></div>
+</div></div>
+
+<div class="pane" id="p3">
+<div class="grp"><h4>Programming & Analytics</h4><div class="chips"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">R</span><span class="chip">Statistical Analysis</span><span class="chip">SPSS</span></div></div>
+<div class="grp"><h4>Visualization & BI Tools</h4><div class="chips"><span class="chip">Power BI</span><span class="chip">Tableau</span><span class="chip">Advanced Excel</span><span class="chip">Pivot Tables</span><span class="chip">VLOOKUP</span></div></div>
+<div class="grp"><h4>Productivity & ERP</h4><div class="chips"><span class="chip">Tally ERP 9</span><span class="chip">MS Word</span><span class="chip">PowerPoint</span></div></div>
+<div class="grp"><h4>Soft Skills</h4><div class="chips"><span class="chip">Data Storytelling</span><span class="chip">Problem Solving</span><span class="chip">Communication</span><span class="chip">Team Collaboration</span></div></div>
+</div></section>
+
+<section id="contact"><span class="tag">◇ Get In Touch</span><h2>Let's Work <span class="grad">Together</span></h2>
+<p class="sub">Have an opportunity or a question? Send a message or reach out directly.</p>
+<div class="contact"><div>
+<div class="ci"><span>✉️</span><div><small>Email</small><a href="mailto:ramsanthosh1970@gmail.com">ramsanthosh1970@gmail.com</a></div></div>
+<div class="ci"><span>📞</span><div><small>Phone</small><a href="tel:+919941172761">+91 99411 72761</a></div></div>
+<div class="ci"><span>📍</span><div><small>Location</small>Chennai, Tamil Nadu</div></div>
+<div class="ci"><span>🔗</span><div><small>LinkedIn</small><a href="https://www.linkedin.com/in/santhosh-r-analytics" target="_blank" rel="noopener">santhosh-r-analytics</a></div></div>
+</div>
+<form id="f"><input id="n" placeholder="Your name"><input id="e" placeholder="Your email"><textarea id="m" rows="5" placeholder="Your message"></textarea><a class="btn p" id="send" href="#" style="text-align:center">Send Message</a></form></div></section>
+<footer>© Santhosh R. All rights reserved.</footer>
+<div id="lb"><img alt=""></div>
+<script>
+document.querySelectorAll('.tab').forEach(function(t){t.onclick=function(){document.querySelectorAll('.tab,.pane').forEach(function(x){x.classList.remove('on')});t.classList.add('on');document.getElementById(t.dataset.t).classList.add('on')}});
+var lb=document.getElementById('lb');document.querySelectorAll('.card img').forEach(function(i){i.onclick=function(){lb.firstChild.src=i.src;lb.classList.add('on')}});lb.onclick=function(){lb.classList.remove('on')};
+document.getElementById('send').onclick=function(){var b=encodeURIComponent(document.getElementById('m').value+'\n\n'+document.getElementById('n').value+' ('+document.getElementById('e').value+')');this.href='mailto:ramsanthosh1970@gmail.com?subject='+encodeURIComponent('Portfolio enquiry')+'&body='+b};
+
+var CV="...PASTE_ORIGINAL_BASE64_HERE...";
+</script><script>
+(function(){var n=document.querySelector('nav'),b=n.querySelector('.burger');b.onclick=function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)};n.querySelectorAll('ul a').forEach(function(a){a.addEventListener('click',function(){n.classList.remove('open');b.setAttribute('aria-expanded','false')})})})();
+</script>
+</body></html>
